@@ -300,7 +300,8 @@
         }
       ],
       "hasTranscript": "Y",
-      "hasSummary": "N"
+      "hasSummary": "Y",
+      "summaryUpdatedAt": "2026-11-29T13:08:00+09:00"
     },
     {
       "videoId": "wb4W86jr6F0",
