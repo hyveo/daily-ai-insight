@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-11-30T02:55:23.513334+00:00",
+  "generatedAt": "2026-12-01T02:55:24.057908+00:00",
   "playlistId": "PLpDZdhM6kelSHHNdphTwAWuxxwbI4kGyX",
   "playlistTitle": "12시에 만나요",
   "months": [
+    "202612",
     "202611",
     "202610",
     "202609",
@@ -22,8 +23,8 @@
     "addedCount": 1,
     "skippedCount": 49,
     "totalCount": 58,
-    "liveUpsertedVideoId": "RutNXKJQExU",
+    "liveUpsertedVideoId": "tcK_l60y0G8",
     "liveStatus": "live",
-    "liveCheckedAt": "2026-11-30T11:55:22.931744+09:00"
+    "liveCheckedAt": "2026-12-01T11:55:23.369256+09:00"
   }
 }
