@@ -1130,7 +1130,8 @@
         }
       ],
       "hasTranscript": "Y",
-      "hasSummary": "N"
+      "hasSummary": "Y",
+      "summaryUpdatedAt": "2026-12-02T16:16:39+09:00"
     }
   ]
 }
