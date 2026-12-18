@@ -2,11 +2,11 @@
 
 > **AI-powered insight reports from curated content channels — free for everyone.**
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://hyveo.github.io/youtube_daily_archive_pages/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://hyveo.github.io/daily-ai-insight/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Built with AI](https://img.shields.io/badge/Built%20with-AI%20Analysis-blue)]()
 
-**[서비스 바로가기](https://hyveo.github.io/youtube_daily_archive_pages/)** · **[채널](https://hyveo.github.io/youtube_daily_archive_pages/channel.html)** · **[정보](https://hyveo.github.io/youtube_daily_archive_pages/info.html)** · **[한국어](#한국어)** · **[English](#english)**
+**[서비스 바로가기](https://hyveo.github.io/daily-ai-insight/)** · **[채널](https://hyveo.github.io/daily-ai-insight/channel.html)** · **[정보](https://hyveo.github.io/daily-ai-insight/info.html)** · **[한국어](#한국어)** · **[English](#english)**
 
 ---
 
@@ -20,11 +20,9 @@
 
 ## 배포 정보
 
-- 버전: `deploy-192`
-- 마지막 배포일: `2026-12-17 14:18:51 KST`
-- 서비스 URL: https://hyveo.github.io/youtube_daily_archive_pages
-- 소스 커밋: `7f04b79`
-- Actions run: https://github.com/heaun/youtube_daily_archive/actions/runs/49982610797
+- 버전: `deploy-29`
+- 마지막 배포일: `2026-12-19 03:27:30 KST`
+- 서비스 URL: https://hyveo.github.io/daily-ai-insight
 
 ## 현재 공개 데이터
 
@@ -157,11 +155,9 @@ Insight reports are published as a static site via GitHub Pages. No login. No pa
 
 ## Deployment
 
-- Version: `deploy-192`
-- Last deployed: `2026-12-17 14:18:51 KST`
-- Site: https://hyveo.github.io/youtube_daily_archive_pages
-- Source commit: `7f04b79`
-- Actions run: https://github.com/heaun/youtube_daily_archive/actions/runs/49982610797
+- Version: `deploy-29`
+- Last deployed: `2026-12-19 03:27:30 KST`
+- Site: https://hyveo.github.io/daily-ai-insight
 
 ## Current Public Data
 
