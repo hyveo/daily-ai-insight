@@ -20,17 +20,17 @@
 
 ## 배포 정보
 
-- 버전: `deploy-193`
-- 마지막 배포일: `2026-12-22 18:25:47 KST`
+- 버전: `deploy-194`
+- 마지막 배포일: `2026-12-23 14:12:56 KST`
 - 서비스 URL: https://hyveo.github.io/daily-ai-insight
-- 소스 커밋: `605fad9`
-- Actions run: https://github.com/heaun/youtube_daily_archive/actions/runs/51021795730
+- 소스 커밋: `8388bb8`
+- Actions run: https://github.com/heaun/youtube_daily_archive/actions/runs/51253979209
 
 ## 현재 공개 데이터
 
 - 채널 수: 1
-- 공개 영상 메타데이터 수: 168
-- 공개 AI 리포트 수: 166
+- 공개 영상 메타데이터 수: 169
+- 공개 AI 리포트 수: 167
 
 ## 동작 방식
 
@@ -157,17 +157,17 @@ Insight reports are published as a static site via GitHub Pages. No login. No pa
 
 ## Deployment
 
-- Version: `deploy-193`
-- Last deployed: `2026-12-22 18:25:47 KST`
+- Version: `deploy-194`
+- Last deployed: `2026-12-23 14:12:56 KST`
 - Site: https://hyveo.github.io/daily-ai-insight
-- Source commit: `605fad9`
-- Actions run: https://github.com/heaun/youtube_daily_archive/actions/runs/51021795730
+- Source commit: `8388bb8`
+- Actions run: https://github.com/heaun/youtube_daily_archive/actions/runs/51253979209
 
 ## Current Public Data
 
 - Channels: 1
-- Public video metadata records: 168
-- Public AI reports: 166
+- Public video metadata records: 169
+- Public AI reports: 167
 
 ## How It Works
 
